@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receitas Fitness Doces</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+    header {
+      background-color: #6c63ff;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background-color: #f4f4f4;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #6c63ff;
+      font-weight: bold;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #6c63ff;
+      margin-bottom: 10px;
+    }
+    .receita {
+      margin-bottom: 20px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #fafafa;
+      transition: transform 0.3s ease;
+    }
+    .receita:hover {
+      transform: scale(1.02);
+    }
+    .receita h3 {
+      margin-top: 0;
+    }
+    .receita img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .search-box {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .search-box input {
+      padding: 10px;
+      width: 80%;
+      max-width: 400px;
+      border-radius: 20px;
+      border: 1px solid #ddd;
+    }
+    footer {
+      text-align: center;
+      background: #6c63ff;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+  <script>
+    function buscarReceita() {
+      let input = document.getElementById('search').value.toLowerCase();
+      let receitas = document.getElementsByClassName('receita');
+      for (let i = 0; i < receitas.length; i++) {
+        let texto = receitas[i].innerText.toLowerCase();
+        receitas[i].style.display = texto.includes(input) ? "block" : "none";
+      }
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Receitas Fitness Doces</h1>
+    <p>Sabor, saúde e energia em cada sobremesa!</p>
+  </header>
+
+  <nav>
+    <a href="#brigadeiro">Brigadeiro Fit</a>
+    <a href="#panqueca">Panqueca Proteica</a>
+    <a href="#mousse">Mousse de Chocolate</a>
+    <a href="#cookies">Cookies de Aveia</a>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" id="search" onkeyup="buscarReceita()" placeholder="Buscar receita...">
+  </div>
+
+  <main>
+    <section id="brigadeiro" class="receita">
+      <img src="https://www.receiteria.com.br/wp-content/uploads/brigadeiro-fit.jpg" alt="Brigadeiro Fit">
+      <h2>Brigadeiro Fit de Cacau</h2>
+      <p>Uma versão saudável do doce mais amado do Brasil, feita com cacau puro, leite em pó e adoçante natural.</p>
+    </section>
+
+    <section id="panqueca" class="receita">
+      <img src="https://www.receiteria.com.br/wp-content/uploads/panqueca-fit.jpg" alt="Panqueca Proteica">
+      <h2>Panqueca Doce Proteica</h2>
+      <p>Panqueca rápida, feita com banana, aveia e ovo, perfeita para café da manhã ou lanche pós-treino.</p>
+    </section>
+
+    <section id="mousse" class="receita">
+      <img src="https://www.receiteria.com.br/wp-content/uploads/mousse-chocolate-fit.jpg" alt="Mousse de Chocolate Fit">
+      <h2>Mousse de Chocolate Fit</h2>
+      <p>Cremoso e nutritivo, feito com abacate, cacau 100% e mel ou adoçante.</p>
+    </section>
+
+    <section id="cookies" class="receita">
+      <img src="https://www.receiteria.com.br/wp-content/uploads/cookies-fit.jpg" alt="Cookies de Aveia">
+      <h2>Cookies de Aveia e Banana</h2>
+      <p>Uma opção crocante e sem açúcar, perfeita para saciar a vontade de doce sem sair da dieta.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Receitas Fitness Doces - Desenvolvido para quem ama comer bem!</p>
+  </footer>
+</body>
+</html>
